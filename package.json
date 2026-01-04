@@ -1,0 +1,24 @@
+{
+  "name": "user-crud",
+  "version": "1.0.0",
+  "description": "USER CRUD",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aeman205/USER-CRUD.git"
+  },
+  "author": "Aeman",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aeman205/USER-CRUD/issues"
+  },
+  "homepage": "https://github.com/aeman205/USER-CRUD#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.1.1"
+  }
+}
